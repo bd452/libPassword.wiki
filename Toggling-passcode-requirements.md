@@ -10,4 +10,4 @@ To manually set the toggle state:
 
 To fetch the current state of the toggle (it returns a boolean):
 
-`[[libPass sharedInstance] toggleValue]`
+`[libPass toggleValue]`
