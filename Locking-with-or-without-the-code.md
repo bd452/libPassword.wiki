@@ -6,4 +6,4 @@ Locked with the code:
 
 Locked without the code:
 
-`[[LibPass sharedInstance] lockWithCodeEnabled:YES]`
+`[[LibPass sharedInstance] lockWithCodeEnabled:NO]`
