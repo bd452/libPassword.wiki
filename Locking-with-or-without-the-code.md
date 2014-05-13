@@ -2,8 +2,8 @@ The implementation for locking is fairly straightforward. You just copy/paste th
 
 Locked with the code:
 
-`[[libPass sharedInstance] lockWithCodeEnabled:YES]`
+`[[LibPass sharedInstance] lockWithCodeEnabled:YES]`
 
 Locked without the code:
 
-`[[libPass sharedInstance] lockWithCodeEnabled:YES]`
+`[[LibPass sharedInstance] lockWithCodeEnabled:YES]`
