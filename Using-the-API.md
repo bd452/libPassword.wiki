@@ -1,7 +1,7 @@
 There are 3 functions currently supported by libPassword. 
 
 1. Locking with/without the passcode
-    Implementation sample: 
+    * [Implementation](https://github.com/bd452/libPassword/wiki/Locking-with-or-without-the-code)
 
 2. Unlocking with/without the passcode
 3. Toggling the passcode
