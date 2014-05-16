@@ -29,5 +29,6 @@ Example:
 
     %ctor 
     {
+        dlopen("/Library/MobileSubstrate/DynamicLibraries/libPass.dylib", RTLD_NOW | RTLD_GLOBAL); // important so that LibPass is loaded, if the tweak starts with a letter before "L" it will load before libPass so we need to make sure that doesn't happen. 
         [[LibPass sharedInstance] registerDelegate:[[[PassExtender alloc] init] retain]];
     }
