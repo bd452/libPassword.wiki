@@ -23,9 +23,13 @@ A sample to add "hello" could be as follows:
 
 Of course, you can compare `password` to any string, such as the time, a user-defined passcode, etc. The LibPass code comes with a simple TimeCode tweak which demonstrates using both time and custom passcodes.
 
-It isn't done yet - you haven't registered the function with LibPass. You can do that you can register an instance in your `%ctor`. The `retain` is used to make sure that the instance of the class, in this case `PassExtender`, does not become dealloc'd
+It isn't done yet - you haven't registered the function with LibPass. You can do that you can register an instance in your `%ctor`. The `retain` is used to make sure that the instance of the class, in this case `PassExtender`, does not become dealloc'd. You must also import the dlfcn.h header.
 
 Example:
+
+#import <dlfcn.h>
+
+...
 
     %ctor 
     {
