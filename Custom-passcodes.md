@@ -27,9 +27,9 @@ It isn't done yet - you haven't registered the function with LibPass. You can do
 
 Example:
 
-#import <dlfcn.h>
+    #import <dlfcn.h>
 
-...
+    ...
 
     %ctor 
     {
