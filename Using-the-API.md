@@ -1,4 +1,4 @@
-There are 3 functions currently supported by libPassword. 
+There are 4 functions currently supported by libPassword. 
 
 1. Locking with/without the passcode
     * [Implementation](https://github.com/bd452/libPassword/wiki/Locking-with-or-without-the-code)
